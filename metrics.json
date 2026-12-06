@@ -1,0 +1,2630 @@
+{
+ "dataset": {
+  "n_resumes": 2484,
+  "n_train": 1987,
+  "n_test": 497,
+  "categories": [
+   "ACCOUNTANT",
+   "ADVOCATE",
+   "AGRICULTURE",
+   "APPAREL",
+   "ARTS",
+   "AUTOMOBILE",
+   "AVIATION",
+   "BANKING",
+   "BPO",
+   "BUSINESS-DEVELOPMENT",
+   "CHEF",
+   "CONSTRUCTION",
+   "CONSULTANT",
+   "DESIGNER",
+   "DIGITAL-MEDIA",
+   "ENGINEERING",
+   "FINANCE",
+   "FITNESS",
+   "HEALTHCARE",
+   "HR",
+   "INFORMATION-TECHNOLOGY",
+   "PUBLIC-RELATIONS",
+   "SALES",
+   "TEACHER"
+  ],
+  "category_counts": {
+   "INFORMATION-TECHNOLOGY": 120,
+   "BUSINESS-DEVELOPMENT": 120,
+   "ADVOCATE": 118,
+   "CHEF": 118,
+   "FINANCE": 118,
+   "ENGINEERING": 118,
+   "ACCOUNTANT": 118,
+   "FITNESS": 117,
+   "AVIATION": 117,
+   "SALES": 116,
+   "HEALTHCARE": 115,
+   "CONSULTANT": 115,
+   "BANKING": 115,
+   "CONSTRUCTION": 112,
+   "PUBLIC-RELATIONS": 111,
+   "HR": 110,
+   "DESIGNER": 107,
+   "ARTS": 103,
+   "TEACHER": 102,
+   "APPAREL": 97,
+   "DIGITAL-MEDIA": 96,
+   "AGRICULTURE": 63,
+   "AUTOMOBILE": 36,
+   "BPO": 22
+  },
+  "avg_chars": 6295.3087761674715
+ },
+ "category_models": {
+  "Logistic Regression": {
+   "accuracy": 0.6780684104627767,
+   "precision_macro": 0.6730307375214931,
+   "recall_macro": 0.6347266482563966,
+   "f1_macro": 0.6329308902721215,
+   "f1_weighted": 0.6681589162482584,
+   "cv_f1_macro": 0.6178040583678441,
+   "best_params": {
+    "C": 50
+   },
+   "train_seconds": 57.9
+  },
+  "Naive Bayes": {
+   "accuracy": 0.5774647887323944,
+   "precision_macro": 0.5923789535114964,
+   "recall_macro": 0.5373802168782146,
+   "f1_macro": 0.5257750293554299,
+   "f1_weighted": 0.5578962476485646,
+   "cv_f1_macro": 0.4934641303749613,
+   "best_params": {
+    "alpha": 0.03
+   },
+   "train_seconds": 37.9
+  },
+  "SVM": {
+   "accuracy": 0.710261569416499,
+   "precision_macro": 0.6995462933649309,
+   "recall_macro": 0.6672365122164893,
+   "f1_macro": 0.6660448831591728,
+   "f1_weighted": 0.7011363879586721,
+   "cv_f1_macro": 0.6315703513049584,
+   "best_params": {
+    "estimator__C": 1
+   },
+   "train_seconds": 34.4
+  },
+  "Random Forest": {
+   "accuracy": 0.6740442655935613,
+   "precision_macro": 0.6762170169104204,
+   "recall_macro": 0.6222771047284777,
+   "f1_macro": 0.5995551175417279,
+   "f1_weighted": 0.6413120194241311,
+   "cv_f1_macro": 0.6104207163820992,
+   "best_params": {
+    "min_samples_leaf": 2
+   },
+   "train_seconds": 68.3
+  },
+  "Decision Tree": {
+   "accuracy": 0.6056338028169014,
+   "precision_macro": 0.5895809994917455,
+   "recall_macro": 0.5723057913990408,
+   "f1_macro": 0.5735402043348817,
+   "f1_weighted": 0.6088137230068253,
+   "cv_f1_macro": 0.5516573485534535,
+   "best_params": {
+    "max_depth": null,
+    "min_samples_leaf": 1
+   },
+   "train_seconds": 78.8
+  }
+ },
+ "best_category_model": "SVM",
+ "confusion_matrix": [
+  [
+   20,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   15,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   1,
+   0,
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   1,
+   8,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   2,
+   0,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   1,
+   0,
+   2,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   3,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   10,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   5
+  ],
+  [
+   0,
+   3,
+   0,
+   0,
+   0,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   19,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   16,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   21,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   17,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   19,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   2,
+   0,
+   0,
+   10,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   2,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   11,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  [
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   16,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   21,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   24,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   17,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   1,
+   4,
+   2,
+   0,
+   0,
+   0,
+   0,
+   4,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   10,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   16
+  ]
+ ],
+ "classification_report": {
+  "ACCOUNTANT": {
+   "precision": 0.7692307692307693,
+   "recall": 0.8333333333333334,
+   "f1-score": 0.8,
+   "support": 24.0
+  },
+  "ADVOCATE": {
+   "precision": 0.46875,
+   "recall": 0.625,
+   "f1-score": 0.5357142857142857,
+   "support": 24.0
+  },
+  "AGRICULTURE": {
+   "precision": 0.8,
+   "recall": 0.6153846153846154,
+   "f1-score": 0.6956521739130435,
+   "support": 13.0
+  },
+  "APPAREL": {
+   "precision": 0.4444444444444444,
+   "recall": 0.21052631578947367,
+   "f1-score": 0.2857142857142857,
+   "support": 19.0
+  },
+  "ARTS": {
+   "precision": 0.5555555555555556,
+   "recall": 0.47619047619047616,
+   "f1-score": 0.5128205128205128,
+   "support": 21.0
+  },
+  "AUTOMOBILE": {
+   "precision": 1.0,
+   "recall": 0.2857142857142857,
+   "f1-score": 0.4444444444444444,
+   "support": 7.0
+  },
+  "AVIATION": {
+   "precision": 0.9047619047619048,
+   "recall": 0.7916666666666666,
+   "f1-score": 0.8444444444444444,
+   "support": 24.0
+  },
+  "BANKING": {
+   "precision": 0.7272727272727273,
+   "recall": 0.6956521739130435,
+   "f1-score": 0.7111111111111111,
+   "support": 23.0
+  },
+  "BPO": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1-score": 0.0,
+   "support": 4.0
+  },
+  "BUSINESS-DEVELOPMENT": {
+   "precision": 0.6,
+   "recall": 0.875,
+   "f1-score": 0.711864406779661,
+   "support": 24.0
+  },
+  "CHEF": {
+   "precision": 0.85,
+   "recall": 0.7083333333333334,
+   "f1-score": 0.7727272727272727,
+   "support": 24.0
+  },
+  "CONSTRUCTION": {
+   "precision": 0.76,
+   "recall": 0.8636363636363636,
+   "f1-score": 0.8085106382978723,
+   "support": 22.0
+  },
+  "CONSULTANT": {
+   "precision": 0.8333333333333334,
+   "recall": 0.43478260869565216,
+   "f1-score": 0.5714285714285714,
+   "support": 23.0
+  },
+  "DESIGNER": {
+   "precision": 0.8695652173913043,
+   "recall": 0.9523809523809523,
+   "f1-score": 0.9090909090909091,
+   "support": 21.0
+  },
+  "DIGITAL-MEDIA": {
+   "precision": 0.7857142857142857,
+   "recall": 0.5789473684210527,
+   "f1-score": 0.6666666666666666,
+   "support": 19.0
+  },
+  "ENGINEERING": {
+   "precision": 0.76,
+   "recall": 0.7916666666666666,
+   "f1-score": 0.7755102040816326,
+   "support": 24.0
+  },
+  "FINANCE": {
+   "precision": 0.8636363636363636,
+   "recall": 0.7916666666666666,
+   "f1-score": 0.8260869565217391,
+   "support": 24.0
+  },
+  "FITNESS": {
+   "precision": 0.7916666666666666,
+   "recall": 0.8260869565217391,
+   "f1-score": 0.8085106382978723,
+   "support": 23.0
+  },
+  "HEALTHCARE": {
+   "precision": 0.5714285714285714,
+   "recall": 0.6956521739130435,
+   "f1-score": 0.6274509803921569,
+   "support": 23.0
+  },
+  "HR": {
+   "precision": 0.84,
+   "recall": 0.9545454545454546,
+   "f1-score": 0.8936170212765957,
+   "support": 22.0
+  },
+  "INFORMATION-TECHNOLOGY": {
+   "precision": 0.8275862068965517,
+   "recall": 1.0,
+   "f1-score": 0.9056603773584906,
+   "support": 24.0
+  },
+  "PUBLIC-RELATIONS": {
+   "precision": 0.6538461538461539,
+   "recall": 0.7727272727272727,
+   "f1-score": 0.7083333333333334,
+   "support": 22.0
+  },
+  "SALES": {
+   "precision": 0.4166666666666667,
+   "recall": 0.43478260869565216,
+   "f1-score": 0.425531914893617,
+   "support": 23.0
+  },
+  "TEACHER": {
+   "precision": 0.6956521739130435,
+   "recall": 0.8,
+   "f1-score": 0.7441860465116279,
+   "support": 20.0
+  },
+  "accuracy": 0.710261569416499,
+  "macro avg": {
+   "precision": 0.6995462933649309,
+   "recall": 0.6672365122164893,
+   "f1-score": 0.6660448831591728,
+   "support": 497.0
+  },
+  "weighted avg": {
+   "precision": 0.7164624548085584,
+   "recall": 0.710261569416499,
+   "f1-score": 0.7011363879586721,
+   "support": 497.0
+  }
+ },
+ "skill_idf": {
+  "Python": 5.1044558718264215,
+  "Java": 4.613335319139763,
+  "JavaScript": 4.74049049462501,
+  "TypeScript": 8.124880757970784,
+  "C++": 4.5985202333546225,
+  "C#": 5.180441778804343,
+  "C": 3.1761208675926156,
+  "R": 3.614021251453934,
+  "Go": 3.9738408520721378,
+  "Ruby": 7.208590026096629,
+  "PHP": 5.011365448760409,
+  "Swift": 5.984814594474513,
+  "Kotlin": 8.81802793853073,
+  "Scala": 7.719415649862619,
+  "MATLAB": 5.234509000074619,
+  "Perl": 6.178970608915471,
+  "Shell Scripting": 5.5221910725264,
+  "VBA": 5.599152113662528,
+  "SAS": 5.4168305568685735,
+  "Rust": 8.124880757970784,
+  "Visual Basic": 4.906004933102583,
+  "HTML": 3.755432905503762,
+  "CSS": 4.555348061489413,
+  "React": 7.026268469302674,
+  "Angular": 6.620803361194509,
+  "Vue.js": 8.81802793853073,
+  "Node.js": 7.719415649862619,
+  "Django": 8.81802793853073,
+  "Flask": 8.124880757970784,
+  "Spring": 4.1640675883732055,
+  ".NET": 5.1044558718264215,
+  "jQuery": 5.984814594474513,
+  "Bootstrap": 6.333121288742729,
+  "REST API": 5.352292035731002,
+  "Microservices": 7.719415649862619,
+  "Git": 5.773505500807306,
+  "Software Testing": 5.234509000074619,
+  "Web Development": 4.090640119818389,
+  "Mobile Development": 5.1044558718264215,
+  "WordPress": 5.056827822837167,
+  "Software Development": 4.222908088396139,
+  "Object-Oriented Programming": 5.773505500807306,
+  "SQL": 3.7242777377239666,
+  "MySQL": 5.129148484416793,
+  "PostgreSQL": 7.026268469302674,
+  "Oracle Database": 5.559931400509247,
+  "SQL Server": 4.674893212139196,
+  "MongoDB": 7.208590026096629,
+  "NoSQL": 7.208590026096629,
+  "Redis": 8.81802793853073,
+  "Data Warehousing": 5.2626798770413155,
+  "ETL": 5.984814594474513,
+  "Data Modeling": 6.738586396850893,
+  "Snowflake": 8.81802793853073,
+  "Teradata": 7.026268469302674,
+  "Database Administration": 4.285428445377473,
+  "Machine Learning": 6.045439216290948,
+  "Deep Learning": 6.5154428455366835,
+  "Natural Language Processing": 7.719415649862619,
+  "Computer Vision": 7.208590026096629,
+  "Artificial Intelligence": 7.208590026096629,
+  "TensorFlow": 7.431733577410839,
+  "PyTorch": 8.81802793853073,
+  "Scikit-learn": 7.431733577410839,
+  "Pandas": 7.026268469302674,
+  "NumPy": 8.124880757970784,
+  "Data Analysis": 3.647543943492577,
+  "Data Visualization": 6.420132665732359,
+  "Statistics": 3.6881292236076555,
+  "Predictive Modeling": 8.124880757970784,
+  "Big Data": 6.5154428455366835,
+  "Hadoop": 7.719415649862619,
+  "Spark": 6.333121288742729,
+  "Tableau": 5.5221910725264,
+  "Power BI": 7.431733577410839,
+  "Business Intelligence": 4.318218268200464,
+  "Data Mining": 6.109977737428519,
+  "A/B Testing": 6.5154428455366835,
+  "Google Analytics": 4.829043891966455,
+  "AWS": 5.559931400509247,
+  "Azure": 6.333121288742729,
+  "Google Cloud": 7.208590026096629,
+  "Docker": 7.431733577410839,
+  "Kubernetes": 8.124880757970784,
+  "Jenkins": 6.420132665732359,
+  "CI/CD": 6.872117789475416,
+  "Terraform": 8.81802793853073,
+  "Linux": 4.3406911240525226,
+  "Unix": 4.690893553485637,
+  "Ansible": 8.81802793853073,
+  "Networking": 3.1481470155502094,
+  "Cybersecurity": 4.42357878385829,
+  "Cisco": 4.296239361481689,
+  "Firewall": 4.946826927622839,
+  "Virtualization": 4.79267624779558,
+  "Windows Server": 4.886202305806403,
+  "Active Directory": 4.387211139687416,
+  "System Administration": 5.154466292401082,
+  "Technical Support": 3.4289562087142285,
+  "ITIL": 5.2626798770413155,
+  "Troubleshooting": 2.9979450081783674,
+  "Microsoft Excel": 1.977481409242042,
+  "Microsoft Word": 3.021970187765357,
+  "Microsoft PowerPoint": 2.607427861506076,
+  "Microsoft Outlook": 4.318218268200464,
+  "Microsoft Access": 4.363680642277221,
+  "Microsoft Office": 1.9914827149741354,
+  "SharePoint": 4.099529067235634,
+  "Jira": 5.321520377064249,
+  "Confluence": 6.620803361194509,
+  "Microsoft Project": 4.42357878385829,
+  "Visio": 4.193055125246458,
+  "SAP": 3.5869193216761426,
+  "Salesforce": 4.659144855171057,
+  "CRM": 3.8482146389547283,
+  "ERP": 3.6195309072649033,
+  "QuickBooks": 3.700034126113974,
+  "Google Workspace": 6.045439216290948,
+  "Project Management": 2.252762968495368,
+  "Program Management": 4.774976670696179,
+  "Product Management": 4.613335319139763,
+  "Agile": 4.5985202333546225,
+  "Scrum": 5.129148484416793,
+  "Kanban": 5.927656180634564,
+  "Waterfall": 5.726985485172413,
+  "PMP": 5.207110025886505,
+  "Six Sigma": 4.222908088396139,
+  "Lean": 4.243316960027347,
+  "Process Improvement": 3.046586815400713,
+  "Strategic Planning": 3.4063818866756894,
+  "Operations Management": 3.2270409580198725,
+  "Supply Chain": 4.387211139687416,
+  "Logistics": 3.419865237012976,
+  "Inventory Management": 2.167748889943307,
+  "Procurement": 2.6695596426130823,
+  "Quality Assurance": 2.6695596426130823,
+  "Vendor Management": 4.212857752542638,
+  "Change Management": 4.154588844418662,
+  "Risk Management": 3.5399132793002117,
+  "Budgeting": 1.8963697543796005,
+  "Forecasting": 2.989082320920522,
+  "Stakeholder Management": 6.253078581069192,
+  "Resource Planning": 3.8007481017158047,
+  "Scheduling": 2.0941954977095207,
+  "Communication": 1.5568028465588082,
+  "Verbal Communication": 3.8482146389547283,
+  "Written Communication": 3.550169779467401,
+  "Leadership": 1.8501187367288447,
+  "Teamwork": 2.1523442207483203,
+  "Problem Solving": 2.2842391005973854,
+  "Critical Thinking": 3.7366235735462663,
+  "Analytical Skills": 2.7994347240344943,
+  "Time Management": 2.633879047593246,
+  "Adaptability": 3.35844242438657,
+  "Creativity": 2.8831337429111414,
+  "Negotiation": 2.909945000361798,
+  "Customer Service": 1.731290004020152,
+  "Interpersonal Skills": 2.652610084299309,
+  "Presentation Skills": 2.5836172128123573,
+  "Public Speaking": 4.32939156879859,
+  "Conflict Resolution": 3.614021251453934,
+  "Decision Making": 3.5922812648175277,
+  "Attention to Detail": 2.6359430318140973,
+  "Organizational Skills": 3.155067458394783,
+  "Multitasking": 3.179673269196983,
+  "Mentoring": 2.6114520118058016,
+  "Active Listening": 4.613335319139763,
+  "Work Ethic": 2.6297638154481393,
+  "Team Building": 3.4244003921783674,
+  "Bilingual": 3.6822295014804673,
+  "Accounting": 2.4584540698583517,
+  "Financial Analysis": 3.6822295014804673,
+  "Financial Reporting": 3.3005750420660216,
+  "Auditing": 2.5357611916347227,
+  "Accounts Payable": 3.475693686565918,
+  "Accounts Receivable": 3.208556143345769,
+  "Payroll": 2.7244581684855937,
+  "Bookkeeping": 4.193055125246458,
+  "Tax Preparation": 3.8622008809294686,
+  "GAAP": 4.541361819514673,
+  "Account Reconciliation": 3.151601250418297,
+  "General Ledger": 3.48530914526536,
+  "Financial Modeling": 5.1044558718264215,
+  "Cost Accounting": 4.56953269648137,
+  "Credit Analysis": 4.810694753298258,
+  "Loan Processing": 3.9127531600923,
+  "Investment Banking": 4.233060459860157,
+  "Regulatory Compliance": 2.083436278557781,
+  "AML/KYC": 5.559931400509247,
+  "Cash Handling": 3.545028379966982,
+  "Sales": 1.6417734065135852,
+  "Business Development": 3.065455299705096,
+  "Lead Generation": 4.014006893797473,
+  "Account Management": 3.5097602411295243,
+  "Marketing": 2.051836223870379,
+  "Digital Marketing": 4.375376682040413,
+  "SEO": 4.5275684973823385,
+  "SEM": 4.906004933102583,
+  "Social Media": 2.9920278311502786,
+  "Content Marketing": 4.513962845326559,
+  "Email Marketing": 4.989386542041634,
+  "Market Research": 3.8763855159214247,
+  "Brand Management": 3.7120824646301487,
+  "Public Relations": 3.2012568408641577,
+  "Advertising": 3.091180190943532,
+  "Copywriting": 5.927656180634564,
+  "Event Planning": 3.8622008809294686,
+  "Merchandising": 3.366989484965029,
+  "Customer Acquisition": 4.5985202333546225,
+  "Recruiting": 2.909945000361798,
+  "Onboarding": 4.055854003732973,
+  "Employee Relations": 3.6705334617172762,
+  "Performance Management": 3.69406395912747,
+  "Benefits Administration": 4.757584927984309,
+  "Compensation": 3.676364382028069,
+  "HRIS": 3.8835540054000375,
+  "Training and Development": 2.8391421736296074,
+  "Labor Law": 4.243316960027347,
+  "Workforce Planning": 4.847736024978607,
+  "Adobe Photoshop": 3.480489858829411,
+  "Adobe Illustrator": 3.9352260159443584,
+  "Adobe InDesign": 4.513962845326559,
+  "Adobe Creative Suite": 4.79267624779558,
+  "Graphic Design": 4.222908088396139,
+  "UI/UX Design": 4.74049049462501,
+  "Web Design": 4.674893212139196,
+  "Video Editing": 5.033838304612468,
+  "Photography": 4.5985202333546225,
+  "Typography": 6.333121288742729,
+  "Figma": 8.81802793853073,
+  "Sketch": 5.056827822837167,
+  "Animation": 5.321520377064249,
+  "3D Modeling": 6.178970608915471,
+  "Interior Design": 5.321520377064249,
+  "Fashion Design": 5.927656180634564,
+  "AutoCAD": 4.173637039389357,
+  "SolidWorks": 5.321520377064249,
+  "CAD": 4.448580086063707,
+  "PLC": 5.352292035731002,
+  "Mechanical Design": 4.79267624779558,
+  "Electrical Engineering": 4.886202305806403,
+  "HVAC": 5.207110025886505,
+  "Blueprint Reading": 5.639974108182783,
+  "Manufacturing": 3.35844242438657,
+  "Welding": 5.129148484416793,
+  "Preventive Maintenance": 2.172936969025085,
+  "Safety Compliance": 3.529760907836194,
+  "Construction Management": 4.989386542041634,
+  "Cost Estimating": 3.7491237363104974,
+  "Surveying": 5.927656180634564,
+  "CNC": 5.352292035731002,
+  "Equipment Operation": 4.296239361481689,
+  "Automotive Repair": 7.719415649862619,
+  "Aircraft Maintenance": 4.707154074357418,
+  "Flight Operations": 4.989386542041634,
+  "Patient Care": 4.193055125246458,
+  "CPR": 3.3843059349764895,
+  "HIPAA": 4.5985202333546225,
+  "Medical Terminology": 4.866784219949302,
+  "Electronic Health Records": 4.847736024978607,
+  "Nursing": 3.7060401501741858,
+  "Phlebotomy": 5.773505500807306,
+  "Clinical Research": 5.639974108182783,
+  "Medication Administration": 5.773505500807306,
+  "Curriculum Development": 3.827595351751993,
+  "Classroom Management": 3.197627072813579,
+  "Special Education": 4.774976670696179,
+  "Tutoring": 4.411308691266476,
+  "Personal Training": 3.8551833082708216,
+  "Food Safety": 3.8412941961101548,
+  "Menu Planning": 5.129148484416793,
+  "Food Preparation": 3.700034126113974,
+  "Catering": 3.8835540054000375,
+  "Kitchen Management": 4.5985202333546225,
+  "Legal Research": 5.726985485172413,
+  "Litigation": 5.384040734045583,
+  "Contract Drafting": 2.708780355766364,
+  "Legal Writing": 5.2626798770413155,
+  "Case Management": 4.222908088396139,
+  "Paralegal": 5.352292035731002,
+  "Grant Writing": 3.8140816325852698,
+  "Crop Management": 6.620803361194509,
+  "Livestock": 6.333121288742729
+ },
+ "skill_df": {
+  "Swift": 16,
+  "Web Development": 112,
+  "Data Analysis": 175,
+  "Statistics": 168,
+  "Operations Management": 267,
+  "Inventory Management": 772,
+  "Procurement": 467,
+  "Budgeting": 1013,
+  "Leadership": 1061,
+  "Analytical Skills": 410,
+  "Time Management": 484,
+  "Customer Service": 1195,
+  "Presentation Skills": 509,
+  "Conflict Resolution": 181,
+  "Accounting": 577,
+  "Payroll": 442,
+  "Sales": 1307,
+  "Marketing": 867,
+  "Social Media": 338,
+  "Public Relations": 274,
+  "Advertising": 306,
+  "Employee Relations": 171,
+  "Performance Management": 167,
+  "Compensation": 170,
+  "Training and Development": 394,
+  "Medical Terminology": 51,
+  "Networking": 289,
+  "Microsoft Office": 921,
+  "SharePoint": 111,
+  "Project Management": 709,
+  "Process Improvement": 320,
+  "Communication": 1423,
+  "Auditing": 534,
+  "Cash Handling": 194,
+  "Brand Management": 164,
+  "Recruiting": 367,
+  "HRIS": 138,
+  "Adobe Photoshop": 207,
+  "Adobe Illustrator": 131,
+  "Adobe InDesign": 73,
+  "Graphic Design": 98,
+  "Web Design": 62,
+  "Video Editing": 43,
+  "Database Administration": 92,
+  "Microsoft Excel": 934,
+  "Microsoft Word": 328,
+  "Strategic Planning": 223,
+  "Quality Assurance": 467,
+  "Creativity": 377,
+  "Negotiation": 367,
+  "Mentoring": 495,
+  "Regulatory Compliance": 840,
+  "Benefits Administration": 57,
+  "Labor Law": 96,
+  "Preventive Maintenance": 768,
+  "Safety Compliance": 197,
+  "Nursing": 165,
+  "Microsoft PowerPoint": 497,
+  "Microsoft Outlook": 89,
+  "Teamwork": 784,
+  "Case Management": 98,
+  "Visio": 101,
+  "Resource Planning": 150,
+  "Problem Solving": 687,
+  "Decision Making": 185,
+  "Financial Reporting": 248,
+  "Workforce Planning": 52,
+  "Catering": 138,
+  "Contract Drafting": 449,
+  "Attention to Detail": 483,
+  "Business Development": 314,
+  "Paralegal": 31,
+  "ERP": 180,
+  "Scheduling": 831,
+  "Classroom Management": 275,
+  "Vendor Management": 99,
+  "Team Building": 219,
+  "Bookkeeping": 101,
+  "Onboarding": 116,
+  "Market Research": 139,
+  "R": 181,
+  "Six Sigma": 98,
+  "Lean": 96,
+  "Accounts Payable": 208,
+  "General Ledger": 206,
+  "QuickBooks": 166,
+  "Logistics": 220,
+  "Interpersonal Skills": 475,
+  "Account Reconciliation": 288,
+  "Microsoft Access": 85,
+  "Organizational Skills": 287,
+  "Work Ethic": 486,
+  "Event Planning": 141,
+  "SAP": 186,
+  "Multitasking": 280,
+  "Active Listening": 66,
+  "Accounts Receivable": 272,
+  "Account Management": 201,
+  "Change Management": 105,
+  "Risk Management": 195,
+  "Lead Generation": 121,
+  "CPR": 228,
+  "Go": 126,
+  "Product Management": 66,
+  "Verbal Communication": 143,
+  "Public Speaking": 88,
+  "Legal Research": 21,
+  "Technical Support": 218,
+  "Program Management": 56,
+  "Bilingual": 169,
+  "Manufacturing": 234,
+  "Special Education": 56,
+  "Food Safety": 144,
+  "Spring": 104,
+  "Critical Thinking": 160,
+  "Kitchen Management": 67,
+  "Forecasting": 339,
+  "Merchandising": 232,
+  "Food Preparation": 166,
+  "Written Communication": 193,
+  "Aircraft Maintenance": 60,
+  "Java": 66,
+  "C++": 67,
+  "C": 281,
+  "Visual Basic": 49,
+  "SQL": 162,
+  "Adaptability": 234,
+  "Troubleshooting": 336,
+  "Tax Preparation": 141,
+  "Business Intelligence": 89,
+  "Surveying": 17,
+  "VBA": 24,
+  "Microsoft Project": 80,
+  "Git": 20,
+  "Cost Estimating": 158,
+  "Tableau": 26,
+  "Personal Training": 142,
+  "Medication Administration": 20,
+  "Litigation": 30,
+  "Cisco": 91,
+  "HIPAA": 67,
+  "Financial Analysis": 169,
+  "Loan Processing": 134,
+  "Electronic Health Records": 52,
+  "JavaScript": 58,
+  "HTML": 157,
+  "CSS": 70,
+  "Electrical Engineering": 50,
+  "Grant Writing": 148,
+  "Software Development": 98,
+  "CRM": 143,
+  "Patient Care": 101,
+  ".NET": 40,
+  "SQL Server": 62,
+  "Data Warehousing": 34,
+  "ETL": 16,
+  "Data Modeling": 7,
+  "Linux": 87,
+  "Unix": 61,
+  "System Administration": 38,
+  "UI/UX Design": 58,
+  "Interior Design": 32,
+  "Flight Operations": 45,
+  "Construction Management": 45,
+  "Equipment Operation": 91,
+  "AutoCAD": 103,
+  "CAD": 78,
+  "Fashion Design": 17,
+  "Blueprint Reading": 23,
+  "Sketch": 42,
+  "Adobe Creative Suite": 55,
+  "Typography": 11,
+  "Virtualization": 55,
+  "Animation": 32,
+  "C#": 37,
+  "PHP": 44,
+  "Angular": 8,
+  "jQuery": 16,
+  "Software Testing": 35,
+  "MySQL": 39,
+  "Jira": 32,
+  "Agile": 67,
+  "Scrum": 39,
+  "Curriculum Development": 146,
+  "Supply Chain": 83,
+  "Tutoring": 81,
+  "Bootstrap": 11,
+  "REST API": 31,
+  "Object-Oriented Programming": 20,
+  "Confluence": 8,
+  "Investment Banking": 97,
+  "Python": 40,
+  "MATLAB": 35,
+  "3D Modeling": 13,
+  "SolidWorks": 32,
+  "Mechanical Design": 55,
+  "Welding": 39,
+  "Clinical Research": 23,
+  "Perl": 13,
+  "Shell Scripting": 26,
+  "Oracle Database": 25,
+  "Windows Server": 50,
+  "Salesforce": 63,
+  "Google Workspace": 15,
+  "PLC": 31,
+  "CNC": 31,
+  "ITIL": 34,
+  "Waterfall": 21,
+  "Cost Accounting": 69,
+  "Photography": 67,
+  "Big Data": 9,
+  "AWS": 25,
+  "Copywriting": 17,
+  "Legal Writing": 34,
+  "HVAC": 36,
+  "Content Marketing": 73,
+  "Google Analytics": 53,
+  "Artificial Intelligence": 4,
+  "Data Visualization": 10,
+  "Customer Acquisition": 67,
+  "WordPress": 42,
+  "Stakeholder Management": 12,
+  "Mobile Development": 40,
+  "Active Directory": 83,
+  "SEO": 72,
+  "Digital Marketing": 84,
+  "SEM": 49,
+  "Cybersecurity": 80,
+  "SAS": 29,
+  "Firewall": 47,
+  "PMP": 36,
+  "Spark": 11,
+  "Azure": 11,
+  "Email Marketing": 45,
+  "Kanban": 17,
+  "AML/KYC": 25,
+  "React": 5,
+  "Microservices": 2,
+  "PostgreSQL": 5,
+  "MongoDB": 4,
+  "NoSQL": 4,
+  "Jenkins": 10,
+  "CI/CD": 6,
+  "Data Mining": 14,
+  "Power BI": 3,
+  "Phlebotomy": 20,
+  "Credit Analysis": 54,
+  "GAAP": 71,
+  "Financial Modeling": 40,
+  "Rust": 1,
+  "Teradata": 5,
+  "Google Cloud": 4,
+  "Hadoop": 2,
+  "Ruby": 4,
+  "Crop Management": 8,
+  "Livestock": 11,
+  "Node.js": 2,
+  "Flask": 1,
+  "TensorFlow": 3,
+  "Scikit-learn": 3,
+  "Pandas": 5,
+  "Deep Learning": 9,
+  "Menu Planning": 39,
+  "Machine Learning": 15,
+  "Scala": 2,
+  "A/B Testing": 9,
+  "Automotive Repair": 2,
+  "NumPy": 1,
+  "Computer Vision": 4,
+  "Predictive Modeling": 1,
+  "TypeScript": 1,
+  "Natural Language Processing": 2,
+  "Docker": 3,
+  "Kubernetes": 1
+ },
+ "top_skills_by_category": {
+  "ACCOUNTANT": [
+   [
+    "Accounting",
+    1.0
+   ],
+   [
+    "Account Reconciliation",
+    0.839
+   ],
+   [
+    "General Ledger",
+    0.771
+   ],
+   [
+    "Auditing",
+    0.746
+   ],
+   [
+    "Financial Reporting",
+    0.729
+   ],
+   [
+    "Budgeting",
+    0.72
+   ],
+   [
+    "Microsoft Excel",
+    0.712
+   ],
+   [
+    "Payroll",
+    0.61
+   ],
+   [
+    "Accounts Payable",
+    0.593
+   ],
+   [
+    "Accounts Receivable",
+    0.593
+   ]
+  ],
+  "ADVOCATE": [
+   [
+    "Customer Service",
+    0.636
+   ],
+   [
+    "Communication",
+    0.602
+   ],
+   [
+    "Sales",
+    0.466
+   ],
+   [
+    "Microsoft Excel",
+    0.449
+   ],
+   [
+    "Leadership",
+    0.441
+   ],
+   [
+    "Problem Solving",
+    0.441
+   ],
+   [
+    "Teamwork",
+    0.415
+   ],
+   [
+    "Microsoft Office",
+    0.356
+   ],
+   [
+    "Scheduling",
+    0.347
+   ],
+   [
+    "Preventive Maintenance",
+    0.314
+   ]
+  ],
+  "AGRICULTURE": [
+   [
+    "Communication",
+    0.587
+   ],
+   [
+    "Leadership",
+    0.508
+   ],
+   [
+    "Microsoft Excel",
+    0.429
+   ],
+   [
+    "Microsoft Office",
+    0.349
+   ],
+   [
+    "Customer Service",
+    0.349
+   ],
+   [
+    "Teamwork",
+    0.302
+   ],
+   [
+    "Presentation Skills",
+    0.286
+   ],
+   [
+    "Mentoring",
+    0.286
+   ],
+   [
+    "Regulatory Compliance",
+    0.286
+   ],
+   [
+    "Project Management",
+    0.27
+   ]
+  ],
+  "APPAREL": [
+   [
+    "Sales",
+    0.887
+   ],
+   [
+    "Inventory Management",
+    0.639
+   ],
+   [
+    "Communication",
+    0.619
+   ],
+   [
+    "Customer Service",
+    0.598
+   ],
+   [
+    "Merchandising",
+    0.577
+   ],
+   [
+    "Microsoft Office",
+    0.433
+   ],
+   [
+    "Microsoft Excel",
+    0.402
+   ],
+   [
+    "Marketing",
+    0.402
+   ],
+   [
+    "Teamwork",
+    0.371
+   ],
+   [
+    "Leadership",
+    0.351
+   ]
+  ],
+  "ARTS": [
+   [
+    "Communication",
+    0.602
+   ],
+   [
+    "Customer Service",
+    0.485
+   ],
+   [
+    "Sales",
+    0.476
+   ],
+   [
+    "Leadership",
+    0.427
+   ],
+   [
+    "Microsoft Office",
+    0.398
+   ],
+   [
+    "Classroom Management",
+    0.388
+   ],
+   [
+    "Teamwork",
+    0.34
+   ],
+   [
+    "Marketing",
+    0.32
+   ],
+   [
+    "Scheduling",
+    0.311
+   ],
+   [
+    "Mentoring",
+    0.301
+   ]
+  ],
+  "AUTOMOBILE": [
+   [
+    "Customer Service",
+    0.667
+   ],
+   [
+    "Sales",
+    0.583
+   ],
+   [
+    "Communication",
+    0.528
+   ],
+   [
+    "Problem Solving",
+    0.417
+   ],
+   [
+    "Microsoft Excel",
+    0.389
+   ],
+   [
+    "Scheduling",
+    0.361
+   ],
+   [
+    "Teamwork",
+    0.361
+   ],
+   [
+    "Regulatory Compliance",
+    0.361
+   ],
+   [
+    "Leadership",
+    0.333
+   ],
+   [
+    "Preventive Maintenance",
+    0.333
+   ]
+  ],
+  "AVIATION": [
+   [
+    "Preventive Maintenance",
+    0.692
+   ],
+   [
+    "Inventory Management",
+    0.496
+   ],
+   [
+    "Communication",
+    0.47
+   ],
+   [
+    "Customer Service",
+    0.462
+   ],
+   [
+    "Regulatory Compliance",
+    0.419
+   ],
+   [
+    "Leadership",
+    0.41
+   ],
+   [
+    "Microsoft Excel",
+    0.402
+   ],
+   [
+    "Scheduling",
+    0.393
+   ],
+   [
+    "Microsoft Office",
+    0.393
+   ],
+   [
+    "Troubleshooting",
+    0.359
+   ]
+  ],
+  "BANKING": [
+   [
+    "Sales",
+    0.748
+   ],
+   [
+    "Regulatory Compliance",
+    0.6
+   ],
+   [
+    "Customer Service",
+    0.557
+   ],
+   [
+    "Communication",
+    0.539
+   ],
+   [
+    "Leadership",
+    0.53
+   ],
+   [
+    "Microsoft Excel",
+    0.487
+   ],
+   [
+    "Marketing",
+    0.426
+   ],
+   [
+    "Loan Processing",
+    0.426
+   ],
+   [
+    "Budgeting",
+    0.417
+   ],
+   [
+    "Microsoft Office",
+    0.4
+   ]
+  ],
+  "BPO": [
+   [
+    "Sales",
+    0.682
+   ],
+   [
+    "Leadership",
+    0.591
+   ],
+   [
+    "Customer Service",
+    0.591
+   ],
+   [
+    "Microsoft Office",
+    0.5
+   ],
+   [
+    "Problem Solving",
+    0.455
+   ],
+   [
+    "Marketing",
+    0.409
+   ],
+   [
+    "Budgeting",
+    0.409
+   ],
+   [
+    "Preventive Maintenance",
+    0.409
+   ],
+   [
+    "Communication",
+    0.409
+   ],
+   [
+    "Mentoring",
+    0.364
+   ]
+  ],
+  "BUSINESS-DEVELOPMENT": [
+   [
+    "Business Development",
+    0.992
+   ],
+   [
+    "Sales",
+    0.917
+   ],
+   [
+    "Marketing",
+    0.808
+   ],
+   [
+    "Leadership",
+    0.567
+   ],
+   [
+    "Budgeting",
+    0.55
+   ],
+   [
+    "Customer Service",
+    0.542
+   ],
+   [
+    "Communication",
+    0.542
+   ],
+   [
+    "Presentation Skills",
+    0.4
+   ],
+   [
+    "Negotiation",
+    0.4
+   ],
+   [
+    "Contract Drafting",
+    0.367
+   ]
+  ],
+  "CHEF": [
+   [
+    "Food Preparation",
+    0.831
+   ],
+   [
+    "Inventory Management",
+    0.686
+   ],
+   [
+    "Customer Service",
+    0.627
+   ],
+   [
+    "Food Safety",
+    0.61
+   ],
+   [
+    "Catering",
+    0.593
+   ],
+   [
+    "Sales",
+    0.534
+   ],
+   [
+    "Scheduling",
+    0.517
+   ],
+   [
+    "Kitchen Management",
+    0.5
+   ],
+   [
+    "Budgeting",
+    0.458
+   ],
+   [
+    "Procurement",
+    0.398
+   ]
+  ],
+  "CONSTRUCTION": [
+   [
+    "Project Management",
+    0.634
+   ],
+   [
+    "Communication",
+    0.607
+   ],
+   [
+    "Budgeting",
+    0.562
+   ],
+   [
+    "Scheduling",
+    0.554
+   ],
+   [
+    "Preventive Maintenance",
+    0.527
+   ],
+   [
+    "Regulatory Compliance",
+    0.5
+   ],
+   [
+    "Customer Service",
+    0.438
+   ],
+   [
+    "Leadership",
+    0.411
+   ],
+   [
+    "Safety Compliance",
+    0.375
+   ],
+   [
+    "Microsoft Excel",
+    0.366
+   ]
+  ],
+  "CONSULTANT": [
+   [
+    "Communication",
+    0.548
+   ],
+   [
+    "Sales",
+    0.548
+   ],
+   [
+    "Project Management",
+    0.461
+   ],
+   [
+    "Budgeting",
+    0.417
+   ],
+   [
+    "Customer Service",
+    0.417
+   ],
+   [
+    "Leadership",
+    0.4
+   ],
+   [
+    "Microsoft Office",
+    0.391
+   ],
+   [
+    "Regulatory Compliance",
+    0.383
+   ],
+   [
+    "Microsoft Excel",
+    0.374
+   ],
+   [
+    "Marketing",
+    0.374
+   ]
+  ],
+  "DESIGNER": [
+   [
+    "Sales",
+    0.505
+   ],
+   [
+    "Communication",
+    0.477
+   ],
+   [
+    "Adobe Photoshop",
+    0.411
+   ],
+   [
+    "Budgeting",
+    0.393
+   ],
+   [
+    "Microsoft Office",
+    0.374
+   ],
+   [
+    "Project Management",
+    0.364
+   ],
+   [
+    "Adobe Illustrator",
+    0.364
+   ],
+   [
+    "Marketing",
+    0.355
+   ],
+   [
+    "Microsoft Excel",
+    0.346
+   ],
+   [
+    "Customer Service",
+    0.346
+   ]
+  ],
+  "DIGITAL-MEDIA": [
+   [
+    "Marketing",
+    0.781
+   ],
+   [
+    "Sales",
+    0.677
+   ],
+   [
+    "Communication",
+    0.646
+   ],
+   [
+    "Social Media",
+    0.604
+   ],
+   [
+    "Budgeting",
+    0.531
+   ],
+   [
+    "Advertising",
+    0.427
+   ],
+   [
+    "Leadership",
+    0.396
+   ],
+   [
+    "Digital Marketing",
+    0.396
+   ],
+   [
+    "Project Management",
+    0.354
+   ],
+   [
+    "Customer Service",
+    0.333
+   ]
+  ],
+  "ENGINEERING": [
+   [
+    "Communication",
+    0.475
+   ],
+   [
+    "Manufacturing",
+    0.466
+   ],
+   [
+    "Project Management",
+    0.458
+   ],
+   [
+    "Microsoft Office",
+    0.449
+   ],
+   [
+    "Leadership",
+    0.415
+   ],
+   [
+    "Preventive Maintenance",
+    0.415
+   ],
+   [
+    "Troubleshooting",
+    0.364
+   ],
+   [
+    "Quality Assurance",
+    0.339
+   ],
+   [
+    "Scheduling",
+    0.331
+   ],
+   [
+    "Microsoft Excel",
+    0.322
+   ]
+  ],
+  "FINANCE": [
+   [
+    "Accounting",
+    0.839
+   ],
+   [
+    "Budgeting",
+    0.754
+   ],
+   [
+    "Auditing",
+    0.653
+   ],
+   [
+    "Sales",
+    0.636
+   ],
+   [
+    "Financial Reporting",
+    0.542
+   ],
+   [
+    "Account Reconciliation",
+    0.542
+   ],
+   [
+    "Regulatory Compliance",
+    0.542
+   ],
+   [
+    "Forecasting",
+    0.534
+   ],
+   [
+    "Microsoft Excel",
+    0.508
+   ],
+   [
+    "Communication",
+    0.5
+   ]
+  ],
+  "FITNESS": [
+   [
+    "Sales",
+    0.667
+   ],
+   [
+    "Customer Service",
+    0.607
+   ],
+   [
+    "Communication",
+    0.564
+   ],
+   [
+    "Personal Training",
+    0.513
+   ],
+   [
+    "Leadership",
+    0.487
+   ],
+   [
+    "Scheduling",
+    0.444
+   ],
+   [
+    "CPR",
+    0.419
+   ],
+   [
+    "Marketing",
+    0.35
+   ],
+   [
+    "Training and Development",
+    0.333
+   ],
+   [
+    "Teamwork",
+    0.316
+   ]
+  ],
+  "HEALTHCARE": [
+   [
+    "Communication",
+    0.609
+   ],
+   [
+    "Customer Service",
+    0.583
+   ],
+   [
+    "Regulatory Compliance",
+    0.539
+   ],
+   [
+    "Leadership",
+    0.496
+   ],
+   [
+    "Scheduling",
+    0.443
+   ],
+   [
+    "Sales",
+    0.417
+   ],
+   [
+    "Microsoft Office",
+    0.409
+   ],
+   [
+    "Nursing",
+    0.391
+   ],
+   [
+    "Teamwork",
+    0.383
+   ],
+   [
+    "Microsoft Excel",
+    0.357
+   ]
+  ],
+  "HR": [
+   [
+    "Recruiting",
+    0.773
+   ],
+   [
+    "Payroll",
+    0.682
+   ],
+   [
+    "Employee Relations",
+    0.673
+   ],
+   [
+    "Communication",
+    0.645
+   ],
+   [
+    "Regulatory Compliance",
+    0.609
+   ],
+   [
+    "Compensation",
+    0.6
+   ],
+   [
+    "Microsoft Excel",
+    0.591
+   ],
+   [
+    "Performance Management",
+    0.527
+   ],
+   [
+    "HRIS",
+    0.5
+   ],
+   [
+    "Leadership",
+    0.491
+   ]
+  ],
+  "INFORMATION-TECHNOLOGY": [
+   [
+    "Communication",
+    0.683
+   ],
+   [
+    "Technical Support",
+    0.592
+   ],
+   [
+    "Preventive Maintenance",
+    0.575
+   ],
+   [
+    "Project Management",
+    0.542
+   ],
+   [
+    "Troubleshooting",
+    0.5
+   ],
+   [
+    "Budgeting",
+    0.5
+   ],
+   [
+    "Leadership",
+    0.458
+   ],
+   [
+    "Networking",
+    0.442
+   ],
+   [
+    "Customer Service",
+    0.425
+   ],
+   [
+    "Active Directory",
+    0.392
+   ]
+  ],
+  "PUBLIC-RELATIONS": [
+   [
+    "Public Relations",
+    0.973
+   ],
+   [
+    "Communication",
+    0.901
+   ],
+   [
+    "Marketing",
+    0.82
+   ],
+   [
+    "Social Media",
+    0.658
+   ],
+   [
+    "Budgeting",
+    0.541
+   ],
+   [
+    "Sales",
+    0.532
+   ],
+   [
+    "Leadership",
+    0.514
+   ],
+   [
+    "Advertising",
+    0.495
+   ],
+   [
+    "Microsoft Office",
+    0.486
+   ],
+   [
+    "Project Management",
+    0.414
+   ]
+  ],
+  "SALES": [
+   [
+    "Sales",
+    1.0
+   ],
+   [
+    "Customer Service",
+    0.793
+   ],
+   [
+    "Communication",
+    0.655
+   ],
+   [
+    "Inventory Management",
+    0.483
+   ],
+   [
+    "Marketing",
+    0.448
+   ],
+   [
+    "Teamwork",
+    0.371
+   ],
+   [
+    "Leadership",
+    0.353
+   ],
+   [
+    "Merchandising",
+    0.345
+   ],
+   [
+    "Problem Solving",
+    0.336
+   ],
+   [
+    "Work Ethic",
+    0.319
+   ]
+  ],
+  "TEACHER": [
+   [
+    "Classroom Management",
+    0.765
+   ],
+   [
+    "Curriculum Development",
+    0.627
+   ],
+   [
+    "Communication",
+    0.608
+   ],
+   [
+    "Leadership",
+    0.392
+   ],
+   [
+    "Teamwork",
+    0.343
+   ],
+   [
+    "Microsoft Office",
+    0.324
+   ],
+   [
+    "Customer Service",
+    0.294
+   ],
+   [
+    "Problem Solving",
+    0.294
+   ],
+   [
+    "Microsoft Excel",
+    0.275
+   ],
+   [
+    "Special Education",
+    0.265
+   ]
+  ]
+ },
+ "avg_skills_per_resume": 17.615942028985508,
+ "extraction_benchmark": {
+  "Naive substring (baseline)": {
+   "precision": 0.5230769230769231,
+   "recall": 0.9622641509433962,
+   "f1": 0.6777408637873755,
+   "ms_per_sentence": 0.15
+  },
+  "Dictionary + regex": {
+   "precision": 0.9903846153846154,
+   "recall": 0.9716981132075472,
+   "f1": 0.9809523809523809,
+   "ms_per_sentence": 0.4
+  },
+  "spaCy PhraseMatcher": {
+   "precision": 0.9545454545454546,
+   "recall": 0.9905660377358491,
+   "f1": 0.9722222222222223,
+   "ms_per_sentence": 1.98
+  },
+  "Combined (regex \u222a spaCy)": {
+   "precision": 0.954954954954955,
+   "recall": 1.0,
+   "f1": 0.9769585253456221,
+   "ms_per_sentence": 1.98
+  },
+  "_n_sentences": 46
+ },
+ "skill_inference": {
+  "Category-prior baseline": {
+   "micro_f1": 0.3845338983050847,
+   "macro_f1": 0.23503220793755325,
+   "micro_precision": 0.5655673850947806,
+   "micro_recall": 0.2912932994516517
+  },
+  "OvR Logistic Regression": {
+   "micro_f1": 0.5501812957515222,
+   "macro_f1": 0.496125124744067,
+   "micro_precision": 0.5631652661064426,
+   "micro_recall": 0.5377825331015113
+  },
+  "OvR Linear SVM": {
+   "micro_f1": 0.5527355521328601,
+   "macro_f1": 0.5001088095149927,
+   "micro_precision": 0.5535139484978541,
+   "micro_recall": 0.5519593419820784
+  }
+ },
+ "inference_skills": [
+  "Communication",
+  "Sales",
+  "Customer Service",
+  "Leadership",
+  "Budgeting",
+  "Microsoft Excel",
+  "Microsoft Office",
+  "Marketing",
+  "Regulatory Compliance",
+  "Scheduling",
+  "Teamwork",
+  "Inventory Management",
+  "Preventive Maintenance",
+  "Project Management",
+  "Problem Solving",
+  "Accounting",
+  "Auditing",
+  "Presentation Skills",
+  "Microsoft PowerPoint",
+  "Mentoring",
+  "Work Ethic",
+  "Time Management",
+  "Attention to Detail",
+  "Interpersonal Skills",
+  "Procurement",
+  "Quality Assurance",
+  "Contract Drafting",
+  "Payroll",
+  "Analytical Skills",
+  "Training and Development",
+  "Creativity",
+  "Recruiting",
+  "Negotiation",
+  "Forecasting",
+  "Social Media",
+  "Troubleshooting",
+  "Microsoft Word",
+  "Process Improvement",
+  "Business Development",
+  "Advertising",
+  "Networking",
+  "Account Reconciliation",
+  "Organizational Skills",
+  "C",
+  "Multitasking",
+  "Classroom Management",
+  "Public Relations",
+  "Accounts Receivable",
+  "Operations Management",
+  "Financial Reporting",
+  "Manufacturing",
+  "Adaptability",
+  "Merchandising",
+  "CPR",
+  "Strategic Planning",
+  "Logistics",
+  "Team Building",
+  "Technical Support",
+  "Accounts Payable",
+  "Adobe Photoshop",
+  "General Ledger",
+  "Account Management",
+  "Safety Compliance",
+  "Risk Management",
+  "Cash Handling",
+  "Written Communication",
+  "SAP",
+  "Decision Making",
+  "Conflict Resolution",
+  "R",
+  "ERP",
+  "Data Analysis",
+  "Employee Relations",
+  "Compensation",
+  "Bilingual",
+  "Financial Analysis",
+  "Statistics",
+  "Performance Management",
+  "QuickBooks",
+  "Food Preparation",
+  "Nursing",
+  "Brand Management",
+  "SQL",
+  "Critical Thinking",
+  "Cost Estimating",
+  "HTML",
+  "Resource Planning",
+  "Grant Writing",
+  "Curriculum Development",
+  "Food Safety",
+  "Verbal Communication",
+  "CRM",
+  "Personal Training",
+  "Event Planning",
+  "Tax Preparation",
+  "Market Research",
+  "HRIS",
+  "Catering",
+  "Loan Processing",
+  "Adobe Illustrator"
+ ]
+}
